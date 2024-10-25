@@ -1,0 +1,2 @@
+This module provides a framework for handling structured binary data in Python through two main components: GenericStruct and PrimitiveType. 
+The GenericStruct class serves as a base for creating structured data types, while PrimitiveType defines various primitive data types, including integers, floating-point numbers, characters, and boolean values. Together, they enable the packing and unpacking of binary data with type validation and error handling.
